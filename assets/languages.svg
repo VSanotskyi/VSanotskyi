@@ -3,19 +3,19 @@
   <rect width="860" height="264" rx="8" fill="#0d1117"/>
   <text x="24" y="36" fill="#36BCF7" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="18" font-weight="600">Most Used Languages (accessible owned repos)</text>
   <rect x="24" y="70" width="812" height="10" rx="5" fill="#21262d"/>
-  <rect x="24.00" y="70" width="367.46" height="10" fill="#3178c6"/>
-  <rect x="391.46" y="70" width="345.85" height="10" fill="#f1e05a"/>
-  <rect x="737.30" y="70" width="61.35" height="10" fill="#e34c26"/>
-  <rect x="798.66" y="70" width="29.03" height="10" fill="#563d7c"/>
-  <rect x="827.69" y="70" width="8.31" height="10" fill="#c6538c"/>
+  <rect x="24.00" y="70" width="417.98" height="10" fill="#3178c6"/>
+  <rect x="441.98" y="70" width="306.37" height="10" fill="#f1e05a"/>
+  <rect x="748.35" y="70" width="54.17" height="10" fill="#e34c26"/>
+  <rect x="802.52" y="70" width="26.14" height="10" fill="#563d7c"/>
+  <rect x="828.66" y="70" width="7.34" height="10" fill="#c6538c"/>
     <circle cx="30" cy="106" r="6" fill="#3178c6"/>
-  <text x="46" y="111" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">TypeScript 45.25%</text>
+  <text x="46" y="111" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">TypeScript 51.48%</text>
   <circle cx="30" cy="134" r="6" fill="#f1e05a"/>
-  <text x="46" y="139" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">JavaScript 42.59%</text>
+  <text x="46" y="139" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">JavaScript 37.73%</text>
   <circle cx="30" cy="162" r="6" fill="#e34c26"/>
-  <text x="46" y="167" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">HTML 7.56%</text>
+  <text x="46" y="167" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">HTML 6.67%</text>
   <circle cx="30" cy="190" r="6" fill="#563d7c"/>
-  <text x="46" y="195" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">CSS 3.58%</text>
+  <text x="46" y="195" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">CSS 3.22%</text>
   <circle cx="30" cy="218" r="6" fill="#c6538c"/>
-  <text x="46" y="223" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">SCSS 1.02%</text>
+  <text x="46" y="223" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14">SCSS 0.90%</text>
 </svg>
